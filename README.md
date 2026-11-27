@@ -25,6 +25,13 @@ The [public research archive](https://github.com/Mo22Ha/kuka-research-private) c
 
 Bayesian uncertainty quantification and the philosophical analysis are proposed directions, not completed KUKA findings.
 
+## A personal note on inquiry
+
+> And so I had to reject the comfort of ignorance and the blind devotion to ideas that endure not by virtue of their truth, but by the consent of the many, in order to make room for a new faith.
+>
+> For what are we, we who have been granted the faculty of reason, if not hopeful thinkers in search of a brighter future?
+> And if the light never came, I lost nothing of honour by remaining faithful to it.
+
 ## Other work
 
 **Legali — private project:** structured access to German legal information through Model Context Protocol (MCP). Its code and configuration remain private.
